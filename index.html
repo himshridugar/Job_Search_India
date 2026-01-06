@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Search in India</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="hero">
+    <div class="overlay">
+      <div class="container glass">
+        <h1><i class="fas fa-search"></i> Find Your Dream Job in India</h1>
+
+        <div class="search-box">
+          <input type="text" id="keyword" placeholder="Job title or keyword" />
+          <input type="text" id="location" placeholder="Location (e.g., Bangalore)" />
+          <button onclick="searchJobs()">Search</button>
+        </div>
+
+        <div id="results">
+          <!-- Dynamic job cards will be inserted here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase config -->
+  <script type="module" src="/firebase-config.js"></script>
+
+  <!-- Main logic -->
+  <script type="module" src="/script.js"></script>
+</body>
+</html>
